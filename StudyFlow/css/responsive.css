@@ -1,0 +1,244 @@
+/* ===== TABLETS & ABOVE (max-width: 1199px) ===== */
+@media (max-width: 1199px) {
+  .hero {
+    padding-top: 3.5rem;
+  }
+  
+  .calendar-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-panels {
+    grid-template-columns: 1fr;
+  }
+  
+  .profile-hero {
+    grid-template-columns: 1fr;
+  }
+  
+  .profile-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ===== TABLETS (max-width: 768px) ===== */
+@media (max-width: 768px) {
+  .navbar .container {
+    padding-top: 0.85rem;
+    padding-bottom: 0.85rem;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: block;
+    width: 100%;
+  }
+
+  .mobile-nav .card {
+    border-radius: var(--radius-lg);
+    margin-top: 0.25rem;
+  }
+
+  .window-content {
+    grid-template-columns: 1fr;
+  }
+
+  .mockup-sidebar {
+    flex-direction: row;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mockup-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 4rem 0;
+  }
+  
+  .dashboard-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .quick-actions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .calendar-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .profile-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .profile-form-grid,
+  .profile-meta-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .profile-actions {
+    width: 100%;
+  }
+  
+  .profile-actions .btn {
+    width: 100%;
+  }
+  
+  .course-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .task-toolbar {
+    align-items: stretch;
+  }
+  
+  .search-group {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .filter-group {
+    width: 100%;
+  }
+  
+  .filter-group > div {
+    flex: 1;
+  }
+  
+  .summary-badge {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* ===== MOBILE (max-width: 576px) ===== */
+@media (max-width: 576px) {
+  .hero {
+    padding-top: 2.7rem;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+  
+  .dashboard-metrics,
+  .quick-actions-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .calendar-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .profile-stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .profile-identity {
+    align-items: flex-start;
+  }
+  
+  .task-card-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .task-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-actions {
+    width: 100%;
+  }
+
+  .task-actions .btn {
+    flex: 1;
+  }
+  
+  .panel-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .chart-wrapper,
+  .chart-wrapper.large {
+    min-height: 240px;
+  }
+  
+  .calendar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .calendar-weekdays {
+    display: none;
+  }
+  
+  .calendar-day-cell {
+    min-height: 92px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hero .row {
+    display: flex;
+    align-items: center;
+  }
+
+  .hero .col-lg-7,
+  .hero .col-lg-5 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .hero .hero-card {
+    min-height: 100%;
+  }
+
+  .hero-window {
+    min-height: 100%;
+  }
+
+  .window-content {
+    min-height: 360px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .course-card,
+  .course-card:hover,
+  .course-card:focus-within,
+  .task-card,
+  .task-card:hover,
+  .task-card:focus-within {
+    transition: none;
+    transform: none;
+  }
+}

@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="StudyFlow es una plataforma moderna para organizar cursos, tareas, calendario y progreso académico."
+    />
+    <meta
+      name="keywords"
+      content="studyflow, organización académica, tareas, calendario, cursos, productividad estudiantil"
+    />
+    <meta name="author" content="StudyFlow Team" />
+    <title>StudyFlow | Organiza tu semestre con claridad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="navbar sticky-top">
+      <div class="container d-flex justify-content-between align-items-center py-3">
+        <a class="brand" href="#">
+          <span class="brand-mark">S</span>
+          <span>StudyFlow</span>
+        </a>
+        <nav class="nav-links d-none d-md-flex" aria-label="Navegación principal">
+          <a href="#beneficios">Beneficios</a>
+          <a href="#caracteristicas">Características</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <a class="btn btn-primary btn-sm" href="login.html">Iniciar sesión</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero py-5">
+        <div class="container">
+          <div class="row align-items-center g-5 py-5">
+            <div class="col-lg-7">
+              <p class="eyebrow">Plataforma académica inteligente</p>
+              <h1 class="display-5 fw-bold mb-3">Organiza tu semestre con calma, claridad y foco.</h1>
+              <p class="hero-text lead">
+                StudyFlow reúne cursos, tareas, calendario y progreso académico en un espacio moderno pensado para estudiantes que quieren avanzar sin estrés.
+              </p>
+              <div class="hero-actions d-flex flex-wrap gap-3 mb-4">
+                <a class="btn btn-primary" href="registro.html">Crear mi cuenta</a>
+                <a class="btn btn-outline-secondary" href="#caracteristicas">Ver características</a>
+              </div>
+              <div class="row g-3">
+                <div class="col-sm-4">
+                  <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                      <h3 class="h5 mb-1">4.8/5</h3>
+                      <p class="mb-0 text-muted">estudiantes satisfechos</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-4">
+                  <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                      <h3 class="h5 mb-1">+10k</h3>
+                      <p class="mb-0 text-muted">tareas organizadas</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-4">
+                  <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                      <h3 class="h5 mb-1">24/7</h3>
+                      <p class="mb-0 text-muted">acceso desde cualquier lugar</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="hero-card">
+                <div class="hero-window">
+                  <div class="window-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="window-content">
+                    <div class="mockup-sidebar">
+                      <div class="mockup-pill"></div>
+                      <div class="mockup-pill small"></div>
+                      <div class="mockup-pill small"></div>
+                    </div>
+                    <div class="mockup-main">
+                      <div class="mockup-top">
+                        <div>
+                          <h3 class="h6 mb-1">Mi semana</h3>
+                          <p class="mb-0">4 tareas pendientes</p>
+                        </div>
+                        <div class="mockup-badge">En foco</div>
+                      </div>
+                      <div class="mockup-grid">
+                        <div class="mockup-panel large">
+                          <div class="panel-title">Tareas prioritarias</div>
+                          <div class="task-row"></div>
+                          <div class="task-row short"></div>
+                        </div>
+                        <div class="mockup-panel">
+                          <div class="panel-title">Calendario</div>
+                          <div class="calendar-dots">
+                            <span></span><span></span><span></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-md-3 col-sm-6">
+              <div class="card border-0 shadow-sm h-100 text-center">
+                <div class="card-body">
+                  <h3 class="h2 mb-1">12+</h3>
+                  <p class="mb-0 text-muted">Módulos de organización</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+              <div class="card border-0 shadow-sm h-100 text-center">
+                <div class="card-body">
+                  <h3 class="h2 mb-1">98%</h3>
+                  <p class="mb-0 text-muted">usuarios lo recomiendan</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+              <div class="card border-0 shadow-sm h-100 text-center">
+                <div class="card-body">
+                  <h3 class="h2 mb-1">3 min</h3>
+                  <p class="mb-0 text-muted">para crear tu primer plan</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+              <div class="card border-0 shadow-sm h-100 text-center">
+                <div class="card-body">
+                  <h3 class="h2 mb-1">100%</h3>
+                  <p class="mb-0 text-muted">adaptado a estudiantes</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="beneficios" class="section py-5">
+        <div class="container">
+          <div class="text-center mb-5">
+            <p class="eyebrow">Beneficios</p>
+            <h2 class="fw-bold">Todo lo que necesitas para estudiar mejor.</h2>
+            <p class="text-muted">Una experiencia limpia, clara y enfocada en tu rendimiento.</p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <div class="icon-wrap mb-3"><i class="bi bi-journal-check"></i></div>
+                  <h3 class="h5">Organización inteligente</h3>
+                  <p class="text-muted mb-0">Centraliza tus cursos y tareas sin perder el control ni el contexto.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <div class="icon-wrap mb-3"><i class="bi bi-calendar2-week"></i></div>
+                  <h3 class="h5">Vista semanal clara</h3>
+                  <p class="text-muted mb-0">Planea entregas, evaluaciones y sesiones de estudio con una sola mirada.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <div class="icon-wrap mb-3"><i class="bi bi-graph-up-arrow"></i></div>
+                  <h3 class="h5">Progreso visible</h3>
+                  <p class="text-muted mb-0">Sigue tu avance con métricas simples y motivadoras.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="caracteristicas" class="py-5 bg-white">
+        <div class="container">
+          <div class="text-center mb-5">
+            <p class="eyebrow">Características</p>
+            <h2 class="fw-bold">Todo el control de tu vida académica en un solo lugar.</h2>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <i class="bi bi-mortarboard fs-4 text-primary mb-3"></i>
+                  <h3 class="h5">Cursos</h3>
+                  <p class="text-muted mb-0">Mantén cada materia ordenada y accesible.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <i class="bi bi-list-check fs-4 text-primary mb-3"></i>
+                  <h3 class="h5">Tareas</h3>
+                  <p class="text-muted mb-0">Visualiza entregas y prioridades de forma clara.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <i class="bi bi-calendar3 fs-4 text-primary mb-3"></i>
+                  <h3 class="h5">Calendario</h3>
+                  <p class="text-muted mb-0">Organiza fechas importantes en una vista semanal.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <i class="bi bi-bar-chart fs-4 text-primary mb-3"></i>
+                  <h3 class="h5">Estadísticas</h3>
+                  <p class="text-muted mb-0">Analiza tu rendimiento y mejora tu rutina.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <p class="eyebrow">Vista previa del dashboard</p>
+              <h2 class="fw-bold mb-3">Una experiencia visual pensada para tu día a día.</h2>
+              <p class="text-muted">Desde el resumen semanal hasta el seguimiento de tareas, cada bloque está diseñado para ayudarte a tomar decisiones con más claridad.</p>
+              <ul class="list-unstyled mt-4">
+                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Resúmenes claros del progreso</li>
+                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Vista rápida de entregas próximas</li>
+                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Panel intuitivo para cada materia</li>
+              </ul>
+            </div>
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-lg">
+                <div class="card-body p-4">
+                  <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div>
+                      <h3 class="h5 mb-1">Mi dashboard</h3>
+                      <p class="text-muted mb-0">Semana actual</p>
+                    </div>
+                    <span class="badge bg-primary">En progreso</span>
+                  </div>
+                  <div class="row g-3">
+                    <div class="col-12">
+                      <div class="p-3 rounded bg-light">
+                        <div class="d-flex justify-content-between mb-2">
+                          <strong>Tareas pendientes</strong>
+                          <span>4</span>
+                        </div>
+                        <div class="progress">
+                          <div class="progress-bar" role="progressbar" style="width: 65%"></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-6">
+                      <div class="p-3 rounded bg-light">
+                        <strong>Cursos</strong>
+                        <p class="mb-0 text-muted">3 activos</p>
+                      </div>
+                    </div>
+                    <div class="col-6">
+                      <div class="p-3 rounded bg-light">
+                        <strong>Calendario</strong>
+                        <p class="mb-0 text-muted">2 eventos</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5 bg-white">
+        <div class="container">
+          <div class="text-center mb-5">
+            <p class="eyebrow">Cómo funciona</p>
+            <h2 class="fw-bold">Un flujo simple en tres pasos.</h2>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <span class="badge bg-primary-subtle text-primary mb-3">01</span>
+                  <h3 class="h5">Registra tus cursos</h3>
+                  <p class="text-muted mb-0">Crea tu espacio académico y estructura lo que estás cursando.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <span class="badge bg-primary-subtle text-primary mb-3">02</span>
+                  <h3 class="h5">Organiza tus tareas</h3>
+                  <p class="text-muted mb-0">Prioriza entregas, establece fechas y mantén todo visible.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <span class="badge bg-primary-subtle text-primary mb-3">03</span>
+                  <h3 class="h5">Monitorea tu avance</h3>
+                  <p class="text-muted mb-0">Observa tu progreso y toma mejores decisiones de estudio.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5">
+        <div class="container">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-5">
+              <p class="eyebrow">Opiniones</p>
+              <h2 class="fw-bold mb-3">Estudiantes que ya encontraron su ritmo.</h2>
+              <p class="text-muted">StudyFlow ayuda a convertir el caos académico en una rutina más simple y efectiva.</p>
+            </div>
+            <div class="col-lg-7">
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                      <p class="mb-3">“Pude dejar de perder fechas y organizar mejor mis entregas.”</p>
+                      <strong>María, Ingeniería</strong>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                      <p class="mb-3">“Se siente más limpio, más rápido y mucho menos estresante.”</p>
+                      <strong>Diego, Diseño</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="py-5 bg-white">
+        <div class="container">
+          <div class="text-center mb-5">
+            <p class="eyebrow">Preguntas frecuentes</p>
+            <h2 class="fw-bold">Resolvemos tus dudas de forma rápida.</h2>
+          </div>
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <details class="card border-0 shadow-sm mb-3">
+                <summary class="card-body fw-semibold">¿StudyFlow es gratis?</summary>
+                <div class="card-body pt-0 text-muted">Ofrecemos una experiencia inicial gratuita para comenzar a organizar tus tareas de inmediato.</div>
+              </details>
+              <details class="card border-0 shadow-sm mb-3">
+                <summary class="card-body fw-semibold">¿Funciona para equipos de estudio?</summary>
+                <div class="card-body pt-0 text-muted">Sí, puedes organizar tareas y seguimiento compartido para estudiar en grupo con mayor claridad.</div>
+              </details>
+              <details class="card border-0 shadow-sm mb-3">
+                <summary class="card-body fw-semibold">¿Se puede usar desde el móvil?</summary>
+                <div class="card-body pt-0 text-muted">Sí, la plataforma está preparada para una experiencia cómoda en pantallas pequeñas y grandes.</div>
+              </details>
+              <details class="card border-0 shadow-sm">
+                <summary class="card-body fw-semibold">¿Qué incluye el panel académico?</summary>
+                <div class="card-body pt-0 text-muted">Incluye cursos, tareas, calendario, estadísticas y perfil para centralizar tu organización.</div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="py-5">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <p class="eyebrow">Contacto</p>
+              <h2 class="fw-bold mb-3">¿Tienes una idea o una pregunta?</h2>
+              <p class="text-muted">Estamos listos para ayudarte a llevar tu organización académica al siguiente nivel.</p>
+            </div>
+            <div class="col-lg-6">
+              <form class="card border-0 shadow-sm p-4">
+                <div class="mb-3">
+                  <label for="nombre" class="form-label">Nombre</label>
+                  <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" />
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">Correo electrónico</label>
+                  <input type="email" class="form-control" id="email" placeholder="tu@email.com" />
+                </div>
+                <div class="mb-3">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer py-4">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="mb-0">© 2026 StudyFlow. Organiza tu estudio con claridad.</p>
+        <div class="footer-links">
+          <a href="#beneficios">Beneficios</a>
+          <a href="#caracteristicas">Características</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

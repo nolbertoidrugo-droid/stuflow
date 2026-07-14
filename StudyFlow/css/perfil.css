@@ -1,0 +1,238 @@
+:root {
+  --profile-surface: var(--surface);
+  --profile-surface-soft: var(--surface-soft);
+  --profile-border: var(--border);
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 1200;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  transition: top var(--transition);
+}
+
+.skip-link:focus {
+  top: 1rem;
+  outline: 3px solid rgba(79, 70, 229, 0.24);
+  outline-offset: 2px;
+}
+
+.profile-shell {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.profile-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.profile-card,
+.profile-summary-card,
+.profile-form-card,
+.profile-settings-card,
+.profile-stat-card {
+  border: 1px solid var(--profile-border);
+  border-radius: var(--radius-lg);
+  background: var(--profile-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.profile-summary-card .badge {
+  border-radius: 999px;
+  padding: 0.45rem 0.75rem;
+}
+
+.profile-summary-card .profile-stat-card {
+  background: var(--profile-surface-soft);
+}
+
+.profile-avatar span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.profile-card {
+  overflow: hidden;
+}
+
+.profile-card-body {
+  display: grid;
+  gap: 1rem;
+}
+
+.profile-identity {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.profile-avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--primary), #818cf8);
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.profile-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.profile-meta-item {
+  padding: 0.95rem 1rem;
+  border-radius: 1rem;
+  background: var(--profile-surface-soft);
+  border: 1px solid var(--profile-border);
+}
+
+.profile-meta-label {
+  color: var(--muted);
+  font-size: 0.84rem;
+  margin-bottom: 0.3rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.profile-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.profile-stat-card {
+  padding: 1rem;
+}
+
+.profile-stat-card .stat-icon {
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(79, 70, 229, 0.12);
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+.profile-form-card,
+.profile-settings-card {
+  padding: 1.1rem;
+}
+
+.profile-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.profile-form-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+.profile-photo-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.profile-photo-helper {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.profile-settings-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.profile-setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  background: var(--profile-surface-soft);
+  border: 1px solid var(--profile-border);
+}
+
+.profile-setting-item strong {
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.profile-setting-item span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 1199px) {
+  .profile-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-form-grid,
+  .profile-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-actions {
+    width: 100%;
+  }
+
+  .profile-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .profile-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-identity {
+    align-items: flex-start;
+  }
+}

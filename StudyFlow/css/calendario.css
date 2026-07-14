@@ -1,0 +1,266 @@
+:root {
+  --calendar-surface: var(--surface);
+  --calendar-border: var(--border);
+  --calendar-muted: var(--muted);
+  --calendar-primary: var(--primary);
+  --calendar-soft: var(--primary-soft);
+  --calendar-today: rgba(79, 70, 229, 0.14);
+  --calendar-empty: rgba(248, 250, 252, 0.96);
+}
+
+.calendar-toolbar {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--calendar-border);
+}
+
+.calendar-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.calendar-panel,
+.calendar-side-card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--calendar-border);
+  background: var(--calendar-surface);
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-bottom: 0.8rem;
+}
+
+.calendar-weekday {
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--calendar-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.calendar-day-cell {
+  min-height: 120px;
+  border: 1px solid var(--calendar-border);
+  border-radius: 1rem;
+  padding: 0.7rem;
+  background: var(--calendar-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  text-align: left;
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.calendar-day-cell:hover,
+.calendar-day-cell:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(79, 70, 229, 0.18);
+  box-shadow: var(--shadow-soft);
+  outline: none;
+}
+
+.calendar-day-cell.other-month {
+  background: var(--calendar-empty);
+  color: #94a3b8;
+}
+
+.calendar-day-cell.today {
+  border-color: rgba(79, 70, 229, 0.34);
+  background: var(--calendar-today);
+}
+
+.calendar-day-cell.has-events {
+  box-shadow: inset 0 0 0 1px rgba(79, 70, 229, 0.12);
+}
+
+.calendar-day-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.calendar-day-number {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.day-indicator {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--calendar-primary);
+}
+
+.day-events {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.calendar-event-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--text);
+}
+
+.calendar-event-pill i {
+  font-size: 0.75rem;
+}
+
+.event-examen {
+  background: rgba(239, 68, 68, 0.12);
+  color: #b91c1c;
+}
+
+.event-entrega {
+  background: rgba(234, 88, 12, 0.12);
+  color: #9a2c00;
+}
+
+.event-tutoria {
+  background: rgba(14, 165, 233, 0.12);
+  color: #0369a1;
+}
+
+.event-reunion {
+  background: rgba(79, 70, 229, 0.12);
+  color: var(--calendar-primary);
+}
+
+.event-estudio {
+  background: rgba(16, 185, 129, 0.12);
+  color: #047857;
+}
+
+.event-personal {
+  background: rgba(245, 158, 11, 0.12);
+  color: #b45309;
+}
+
+.more-events {
+  font-size: 0.72rem;
+  color: var(--calendar-muted);
+  font-weight: 600;
+}
+
+.upcoming-events {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.upcoming-event-card {
+  padding: 0.95rem;
+  border: 1px solid var(--calendar-border);
+  border-radius: 1rem;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(248, 250, 252, 0.9));
+  display: grid;
+  gap: 0.45rem;
+}
+
+.upcoming-event-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.upcoming-event-meta {
+  color: var(--calendar-muted);
+  font-size: 0.84rem;
+}
+
+.upcoming-event-type {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  width: fit-content;
+  padding: 0.28rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.73rem;
+  font-weight: 600;
+}
+
+.calendar-toolbar .form-select,
+.calendar-toolbar .form-control,
+#event-form .form-control,
+#event-form .form-select {
+  border-radius: 0.95rem;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.modal-content {
+  border: 0;
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.modal-header {
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.modal-footer {
+  border-top: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.empty-state {
+  padding: 1.25rem;
+  text-align: center;
+  color: var(--calendar-muted);
+  border: 1px dashed var(--border);
+  border-radius: 1rem;
+  background: rgba(248, 250, 252, 0.7);
+}
+
+@media (max-width: 1199px) {
+  .calendar-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .calendar-grid {
+    gap: 0.45rem;
+  }
+
+  .calendar-day-cell {
+    min-height: 96px;
+    padding: 0.55rem;
+  }
+
+  .calendar-weekdays {
+    gap: 0.45rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .calendar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .calendar-weekdays {
+    display: none;
+  }
+
+  .calendar-day-cell {
+    min-height: 92px;
+  }
+}

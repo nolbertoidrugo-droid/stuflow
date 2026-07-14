@@ -1,0 +1,309 @@
+.btn {
+  border-radius: 999px;
+  padding: 0.74rem 1.2rem;
+  font-weight: 600;
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:focus-visible {
+  outline: 2px solid rgba(79, 70, 229, 0.3);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  color: white;
+  border: 0;
+  background: linear-gradient(135deg, var(--primary), #6366f1);
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-primary:hover {
+  color: white;
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+}
+
+.btn-outline-secondary {
+  color: var(--text);
+  border-color: var(--border);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.btn-outline-secondary:hover {
+  background: var(--surface);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.back-to-top-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  min-width: 3.25rem;
+  min-height: 3.25rem;
+  padding: 0;
+  border-radius: 50%;
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+}
+
+.back-to-top-btn:hover,
+.back-to-top-btn:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.back-to-top-btn i {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: rgba(79, 70, 229, 0.2);
+}
+
+.card-body {
+  padding: 1.25rem;
+}
+
+.search-group {
+  width: 100%;
+  max-width: 280px;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.welcome-panel,
+.metric-card,
+.panel-card,
+.dashboard-actions,
+.quick-action-card {
+  border-radius: var(--radius-lg);
+}
+
+.user-chip {
+  background: var(--dashboard-surface-soft);
+  border: 1px solid var(--dashboard-border);
+}
+
+.sidebar-link {
+  border: 1px solid transparent;
+}
+
+.sidebar-link.active {
+  border-color: rgba(79, 70, 229, 0.16);
+  background: var(--dashboard-accent);
+}
+
+.welcome-panel {
+  background: var(--dashboard-surface);
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--dashboard-border);
+}
+
+.metric-card {
+  border: 1px solid var(--dashboard-border);
+  box-shadow: var(--shadow-soft);
+  border-radius: var(--radius-lg);
+  background: var(--dashboard-surface);
+}
+
+.metric-card .metric-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.metric-card h3,
+.metric-card p {
+  overflow-wrap: anywhere;
+}
+
+.panel-card {
+  background: var(--dashboard-surface);
+  border: 1px solid var(--dashboard-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.summary-pill {
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 0.85rem 1rem;
+  min-width: 140px;
+  text-align: center;
+}
+
+.icon-wrap {
+  display: inline-grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.8rem;
+  margin-bottom: 0.9rem;
+  border-radius: 0.95rem;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 1.12rem;
+}
+
+.step-card {
+  position: relative;
+  padding-top: 2.4rem;
+}
+
+.step-number {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: var(--primary);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  padding: 0.8rem 0.95rem;
+  background: var(--surface);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.form-control::placeholder {
+  color: #94a3b8;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: rgba(79, 70, 229, 0.36);
+  box-shadow: 0 0 0 0.2rem rgba(79, 70, 229, 0.14);
+}
+
+.input-group-text {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.input-group .form-control {
+  border-radius: 0 0.95rem 0.95rem 0;
+}
+
+.input-group .btn-outline-secondary {
+  border-radius: 0 0.95rem 0.95rem 0;
+  border-left: 0;
+}
+
+.form-check-input {
+  border: 1px solid var(--border);
+  width: 1rem;
+  height: 1rem;
+}
+
+.form-check-input:checked {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
+}
+
+.form-label {
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.invalid-feedback {
+  display: none;
+  color: #dc3545;
+  font-size: 0.9rem;
+  margin-top: 0.35rem;
+}
+
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+  border-color: #dc3545;
+}
+
+.was-validated .form-control:valid,
+.form-control.is-valid {
+  border-color: #198754;
+}
+
+.progress {
+  height: 0.65rem;
+  border-radius: 999px;
+  background: var(--surface-soft);
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, var(--primary), #818cf8);
+}
+
+.modal-content {
+  border: 0;
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.modal-header {
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.modal-footer {
+  border-top: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.empty-state {
+  padding: 1.25rem;
+  text-align: center;
+  color: var(--muted);
+  border: 1px dashed var(--border);
+  border-radius: 1rem;
+  background: rgba(248, 250, 252, 0.7);
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.table thead th {
+  color: var(--muted);
+  font-weight: 600;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+  background: rgba(248, 250, 252, 0.96);
+}
+
+.table tbody tr {
+  transition: background var(--transition);
+}
+
+.table tbody tr:hover {
+  background: rgba(248, 250, 252, 0.9);
+}

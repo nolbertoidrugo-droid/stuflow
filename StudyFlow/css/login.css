@@ -1,0 +1,12 @@
+/* Estilos específicos del módulo de autenticación */
+.auth-hero-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(241, 245, 249, 0.96));
+  border: 1px solid rgba(226, 232, 240, 0.95) !important;
+  box-shadow: var(--shadow-soft);
+  animation: fadeUp 700ms ease both;
+}
+
+.auth-hero-card .rounded-4 {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(241, 245, 249, 0.96));
+  border-color: rgba(226, 232, 240, 0.95) !important;
+}
